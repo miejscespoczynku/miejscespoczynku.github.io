@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Kontakt – Groby – miejsce spoczynku</title>
+  <meta name="description" content="Kontakt z wydawcą aplikacji Groby – miejsce spoczynku.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" alt="" width="32" height="32">
+        Groby – miejsce spoczynku
+      </a>
+      <nav class="site-nav" aria-label="Główna nawigacja">
+        <a href="index.html">Aplikacja</a>
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="regulamin.html">Regulamin</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap narrow doc">
+    <h1>Kontakt</h1>
+    <p class="meta">Pytanie, błąd albo pomysł na nową funkcję? Napisz do nas.</p>
+    <p id="contact-pending" class="notice" hidden>Adres kontaktowy pojawi się tutaj przed publikacją aplikacji. Do tego czasu formularz jest wyłączony.</p>
+    <noscript><p class="notice">Formularz wymaga włączonej obsługi JavaScript.</p></noscript>
+
+    <form id="contact-form">
+      <div>
+        <label for="topic">Temat</label>
+        <select id="topic" name="topic">
+          <option>Pytanie</option>
+          <option>Zgłoszenie błędu</option>
+          <option>Propozycja</option>
+          <option>Inna sprawa</option>
+        </select>
+      </div>
+      <div>
+        <label for="message">Wiadomość</label>
+        <textarea id="message" name="message" required maxlength="1500"></textarea>
+      </div>
+      <div>
+        <label for="name">Podpis (opcjonalnie)</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="80">
+      </div>
+      <button type="submit">Otwórz w programie pocztowym</button>
+      <p class="hint">Przycisk otworzy Twój program pocztowy z gotową wiadomością – wystarczy ją wysłać. Ta strona niczego nie wysyła ani nie zapisuje.</p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Stopka">
+        <a href="index.html">Aplikacja</a>
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+        <a href="regulamin.html">Regulamin</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <p>Strona nie używa plików cookie ani narzędzi śledzących.</p>
+    </div>
+  </footer>
+  <script src="assets/kontakt.js"></script>
+</body>
+</html>
