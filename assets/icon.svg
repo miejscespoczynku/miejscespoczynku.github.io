@@ -1,41 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2b5c48"/>
-      <stop offset="1" stop-color="#1b4234"/>
+      <stop offset="0" stop-color="#2e6650"/>
+      <stop offset="1" stop-color="#1c4335"/>
     </linearGradient>
-    <clipPath id="pinClip"><path d="M248.6 424.1 152.5 270.7A122 122 0 1 1 359.5 270.7L263.4 424.1Q256 436 248.6 424.1Z"/></clipPath>
-    <clipPath id="urnClip">
-      <circle cx="256" cy="140" r="7.5"/>
-      <path d="M228 164C228 150 284 150 284 164Z"/>
-      <rect x="220" y="166" width="72" height="9" rx="4.5"/>
-      <path d="M230 179C204 190 202 226 226 250 234 258 240 262 241 268H271C272 262 278 258 286 250 310 226 308 190 282 179Z"/>
-      <rect x="232" y="268" width="48" height="9" rx="4"/>
-    </clipPath>
   </defs>
-  <g clip-path="url(#tile)">
-    <rect width="512" height="512" fill="url(#bg)"/>
-    <circle cx="256" cy="206" r="178" fill="#fff" opacity=".05"/>
-    <path fill="#f5f0e4" opacity=".9" d="M98 70a30 30 0 1 0 28 44 24 24 0 0 1-28-44Z"/>
-    <path fill="#1d4939" d="M92 190c22 52 32 150 26 250H60c-6-100 8-198 32-250Z"/>
-    <path fill="#1d4939" d="M424 170c24 56 34 164 28 270h-60c-6-106 6-214 32-270Z"/>
-    <path fill="#163a2d" d="M0 420c96-20 176 6 256 6s168-28 256-8v94H0Z"/>
-    <ellipse cx="256" cy="438" rx="54" ry="8" fill="#0d251c" opacity=".55"/>
-    <g clip-path="url(#pinClip)">
-      <rect width="512" height="512" fill="#f5f0e4"/>
-    </g>
-    <circle cx="256" cy="206" r="88" fill="#1f4a3a"/>
-    <g transform="translate(256 208) scale(1.08) translate(-256 -208)">
-      <g clip-path="url(#urnClip)">
-        <rect width="512" height="512" fill="#e6b84f"/>
-      </g>
-    </g>
-    <g>
-      <rect x="334" y="408" width="34" height="34" rx="9" fill="#d5532c"/>
-      <rect x="330" y="400" width="42" height="10" rx="5" fill="#e6b84f"/>
-      <rect x="344" y="392" width="14" height="10" rx="4" fill="#e6b84f"/>
-      <path fill="#ffe08a" d="M351 414c6 8 8 12 8 16a8 8 0 0 1-16 0c0-5 3-9 8-16Z"/>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g>
+    <path fill="#f5f0e4" d="M248.6 424.1 152.5 270.7A122 122 0 1 1 359.5 270.7L263.4 424.1Q256 436 248.6 424.1Z"/>
+    <circle cx="256" cy="206" r="88" fill="#1c4335"/>
+    <g transform="translate(0 -5)">
+      <path fill="#f5f0e4" d="M214 262V190a42 42 0 0 1 84 0V262Z"/>
+      <rect x="198" y="262" width="116" height="13" rx="5" fill="#f5f0e4"/>
+      <path fill="#1c4335" d="M250 176h12v15h14v12h-14v31h-12v-31h-14v-12h14Z"/>
     </g>
   </g>
 </svg>
