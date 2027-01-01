@@ -1,0 +1,169 @@
+# Groby – miejsce spoczynku: pełna treść strony
+
+Źródło: https://miejscespoczynku.github.io/
+
+## Zapisz, gdzie spoczywają Twoi bliscy
+
+Lokalizacja, zdjęcia i dane grobów w jednym miejscu. Trafisz tam ponownie – także po latach i na cmentarzu, którego nie znasz.
+
+Wkrótce w Google Play
+
+Aplikacja na Androida i iOS jest w przygotowaniu.
+
+### Co potrafi aplikacja
+
+#### Lokalizacja grobu
+
+Zapisz dokładne miejsce na cmentarzu – z GPS i z poprawką na zdjęciu lotniczym.
+
+#### Prowadź na cmentarz
+
+Jednym przyciskiem uruchomisz nawigację do cmentarza i do samego grobu.
+
+#### Zdjęcia
+
+Dodaj zdjęcia nagrobka. Zajmują mało miejsca i zostają w aplikacji.
+
+#### Dane i uwagi
+
+Kto spoczywa w grobie, daty, kwatera, rząd, numer i własne notatki.
+
+#### Kopia zapasowa
+
+Całość zapiszesz do jednego pliku i przeniesiesz na nowy telefon, także z Androida na iPhone’a.
+
+#### Dla rodziny
+
+Udostępnisz bliskim informację o grobie razem z jego położeniem.
+
+### Nie widzimy Twoich danych
+
+- Bez zakładania konta i bez logowania.
+- Bez reklam i bez śledzenia.
+- Nie mamy serwera z Twoimi danymi – nie widzimy ich i nie możemy ich nikomu przekazać.
+- Pełną kopię ze zdjęciami robisz sam, do pliku. Kopia Androida, jeśli ją masz włączoną, zapisuje też dane grobów (bez zdjęć) na Twoim koncie Google.
+
+Szczegóły opisuje [polityka prywatności](https://miejscespoczynku.github.io/polityka-prywatnosci.html).
+
+---
+
+Źródło: https://miejscespoczynku.github.io/polityka-prywatnosci.html
+
+## Polityka prywatności
+
+Aplikacja „Groby – miejsce spoczynku” · wersja z 1 stycznia 2027 r.
+
+**Wersja robocza.** Aplikacja jest w przygotowaniu. Dokument zacznie obowiązywać z dniem jej publikacji i do tego czasu może się zmienić.
+
+### W skrócie
+
+Aplikacja przechowuje Twoje dane na Twoim urządzeniu. Kopię może zrobić tylko Twój telefon, na Twoim własnym koncie, albo Ty sam. Nie zakładasz konta, nie mamy serwera z Twoimi danymi, nie wyświetlamy reklam i nie używamy narzędzi analitycznych ani śledzących.
+
+### 1. Kto odpowiada za aplikację
+
+Wydawcą aplikacji i tej strony jest Piotr Łućko. Kontakt: miejsce.spoczynku@proton.me.
+
+### 2. Dane, które wpisujesz do aplikacji
+
+Dane grobów, osób pochowanych, lokalizacje, zdjęcia i uwagi zapisują się w pamięci Twojego telefonu, w prywatnym katalogu aplikacji. Aplikacja nie wysyła ich do nas ani do nikogo innego. Nie mamy do nich dostępu, więc nie możemy ich odczytać, przekazać ani odzyskać, jeśli je utracisz.
+
+Po odinstalowaniu aplikacji dane znikają z urządzenia razem z nią. Zostają pliki kopii, które sam zapisałeś lub wysłałeś, oraz kopia systemowa, jeśli masz ją włączoną (punkt 4).
+
+### 3. Uprawnienia
+
+- **Lokalizacja** – tylko podczas korzystania z aplikacji i dopiero wtedy, gdy sam użyjesz funkcji, która jej potrzebuje: zapisu położenia grobu, pokazania Twojej pozycji na mapie, prowadzenia do grobu, ułożenia grobów od najbliższych albo wyszukania najbliższych cmentarzy. Aplikacja nie śledzi lokalizacji w tle i nie zapisuje, gdzie byłeś.
+- **Aparat** – żeby zrobić zdjęcie grobu. Na Androidzie zdjęcie robi systemowa aplikacja aparatu, więc nasza aplikacja o to uprawnienie nie prosi.
+- **Zdjęcia** – aplikacja widzi tylko te zdjęcia, które sam wskażesz w systemowym oknie wyboru.
+
+Każdego uprawnienia możesz odmówić lub cofnąć je w ustawieniach telefonu. Aplikacja będzie działać dalej, bez danej funkcji.
+
+### 4. Kiedy dane opuszczają urządzenie
+
+Tylko w sytuacjach opisanych poniżej.
+
+- **Kopia zapasowa i udostępnianie.** Gdy sam utworzysz plik kopii lub udostępnisz informację o grobie, trafia ona tam, dokąd ją wyślesz (na przykład na Twoją pocztę). Plik kopii nie jest zaszyfrowany – przechowuj go w bezpiecznym miejscu. Udostępniana informacja o grobie zawiera odnośnik do Map Google z jego położeniem; otwiera go dopiero odbiorca.
+- **Mapy.** Podkład mapy i zdjęcia lotnicze aplikacja pobiera z serwerów zewnętrznych dostawców: OpenFreeMap oraz Geoportalu (Główny Urząd Geodezji i Kartografii). Dostawcy ci widzą adres IP urządzenia i oglądany obszar mapy. Nie otrzymują danych grobów ani zdjęć.
+- **Nawigacja.** Przycisk „Prowadź” przekazuje współrzędne celu do aplikacji map w Twoim telefonie (Mapy Google lub Mapy Apple), a gdy jej nie ma – do przeglądarki. Dalej obowiązują zasady prywatności tej aplikacji.
+- **Kopia zapasowa systemu.** Jeśli masz włączoną kopię zapasową Androida, system zapisuje dane wpisane do aplikacji (bez zdjęć) na Twoim koncie Google i przywraca je po ponownej instalacji lub na nowym telefonie. Przy bezpośrednim przenoszeniu z telefonu na telefon mogą przejść także zdjęcia. Kopię wyłączysz i usuniesz w ustawieniach telefonu i konta Google. Na iPhonie, jeśli masz włączoną kopię iCloud, system może objąć nią dane aplikacji na Twoim własnym koncie. My nie mamy dostępu do żadnej z tych kopii.
+- **Odnośniki w aplikacji.** Polityka prywatności, regulamin i strona aplikacji z ekranu „O aplikacji” otwierają się w przeglądarce telefonu, a kontakt – w Twoim programie pocztowym.
+- **Dane diagnostyczne.** Ekran „O aplikacji” pokazuje wersję aplikacji i podstawowe dane telefonu (m.in. model, wersję systemu, rozmiar ekranu). Aplikacja ich nie wysyła – trafiają do nas tylko wtedy, gdy sam wkleisz je do wiadomości.
+
+### 5. Ta strona internetowa
+
+Strona nie używa plików cookie, statystyk ani skryptów śledzących. Działa w usłudze GitHub Pages, której operator (GitHub, Inc.) może zapisywać w dziennikach serwera adresy IP odwiedzających.
+
+### 6. Wiadomości, które do nas wysyłasz
+
+Jeśli napiszesz do nas e-mail, wykorzystamy Twój adres i treść wiadomości wyłącznie po to, żeby odpowiedzieć i załatwić sprawę (art. 6 ust. 1 lit. f RODO – nasz uzasadniony interes w prowadzeniu korespondencji). Wiadomości przechowujemy tak długo, jak wymaga tego sprawa, i nie przekazujemy ich innym podmiotom poza dostawcą naszej poczty.
+
+Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, wniesienia sprzeciwu oraz skargi do Prezesa Urzędu Ochrony Danych Osobowych.
+
+### 7. Zmiany
+
+Aktualna wersja polityki jest zawsze na tej stronie. Jeśli aplikacja zacznie działać inaczej, niż tu opisano, zmienimy ten dokument przed wydaniem takiej wersji.
+
+---
+
+Źródło: https://miejscespoczynku.github.io/regulamin.html
+
+## Regulamin
+
+Aplikacja „Groby – miejsce spoczynku” · wersja z 1 stycznia 2027 r.
+
+**Wersja robocza.** Aplikacja jest w przygotowaniu. Dokument zacznie obowiązywać z dniem jej publikacji i do tego czasu może się zmienić.
+
+### 1. Postanowienia ogólne
+
+Regulamin określa zasady korzystania z aplikacji mobilnej „Groby – miejsce spoczynku”. Wydawcą aplikacji jest Piotr Łućko. Kontakt: miejsce.spoczynku@proton.me.
+
+Aplikacja służy do prywatnego przechowywania informacji o grobach: ich położenia, zdjęć, danych osób pochowanych i uwag. Jest bezpłatna i nie wymaga rejestracji.
+
+### 2. Wymagania
+
+Do korzystania z aplikacji potrzebny jest telefon lub tablet z systemem Android albo iOS. Zapis położenia wymaga włączonej lokalizacji, a mapy i nawigacja – połączenia z internetem. Pozostałe funkcje działają bez internetu.
+
+### 3. Twoje dane
+
+Dane wpisane do aplikacji należą do Ciebie i są przechowywane na Twoim urządzeniu. Nie mamy ich kopii, dlatego nie możemy ich odtworzyć po utracie, uszkodzeniu lub wymianie telefonu ani po odinstalowaniu aplikacji. Jeśli masz włączoną kopię zapasową Androida, system może zapisać dane grobów na Twoim koncie Google, ale bez zdjęć; nie mamy wpływu na to, kiedy to robi. Dlatego regularnie twórz kopię zapasową w aplikacji i przechowuj ją poza telefonem.
+
+Wpisując dane innych osób lub udostępniając informacje o grobie, robisz to na własną odpowiedzialność i z poszanowaniem prawa.
+
+### 4. Lokalizacja, mapy i nawigacja
+
+Dokładność zapisanego położenia zależy od urządzenia i warunków odbioru sygnału; może się różnić o kilka lub kilkanaście metrów. Lista cmentarzy i mapy pochodzą z zewnętrznych, otwartych źródeł i mogą być niepełne lub nieaktualne. Nawigację prowadzi zewnętrzna aplikacja map zainstalowana w telefonie.
+
+### 5. Odpowiedzialność
+
+Dokładamy starań, żeby aplikacja działała poprawnie, ale udostępniamy ją bezpłatnie, w takim stanie, w jakim jest. W zakresie dozwolonym przez prawo nie odpowiadamy za utratę danych przechowywanych na urządzeniu ani za skutki niedokładności lokalizacji i map. Postanowienia regulaminu nie ograniczają praw, które przysługują konsumentom na podstawie przepisów.
+
+### 6. Prawa autorskie i źródła danych
+
+Aplikacja i jej elementy są chronione prawem autorskim. Źródła danych:
+
+- Dane map i lista cmentarzy: © [autorzy OpenStreetMap](https://www.openstreetmap.org/copyright), na licencji [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/).
+- Kafelki mapy: [OpenFreeMap](https://openfreemap.org), w schemacie [© OpenMapTiles](https://openmaptiles.org).
+- Zdjęcia lotnicze: Główny Urząd Geodezji i Kartografii, [geoportal.gov.pl](https://www.geoportal.gov.pl).
+
+### 7. Zgłoszenia
+
+Uwagi i zgłoszenia błędów prosimy kierować na adres miejsce.spoczynku@proton.me. Odpowiadamy w ciągu 7 dni.
+
+### 8. Postanowienia końcowe
+
+Regulamin podlega prawu polskiemu. O istotnych zmianach poinformujemy na tej stronie przed ich wejściem w życie. Zasady przetwarzania danych opisuje [polityka prywatności](https://miejscespoczynku.github.io/polityka-prywatnosci.html).
+
+---
+
+Źródło: https://miejscespoczynku.github.io/kontakt.html
+
+## Kontakt
+
+Pytanie, błąd albo pomysł na nową funkcję? Napisz do nas.
+
+miejsce.spoczynku@proton.me
+
+### Zgłaszasz błąd?
+
+Opisz, co się stało, i dołącz dane z telefonu. W aplikacji wejdź w „O aplikacji”, kliknij numer wersji na dole i wybierz „Kopiuj”. Potem wklej je do wiadomości.
+
+Odpowiadamy w ciągu 7 dni.

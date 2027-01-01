@@ -13,16 +13,41 @@
   <meta property="og:url" content="https://miejscespoczynku.github.io/">
   <meta property="og:title" content="Groby – miejsce spoczynku">
   <meta property="og:description" content="Aplikacja na telefon do zapisywania lokalizacji, zdjęć i danych grobów bliskich. Bez konta i bez reklam.">
-  <link rel="icon" href="assets/icon.svg?v=15" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=15">
-  <script src="assets/menu.js?v=15"></script>
+  <meta property="og:image" content="https://miejscespoczynku.github.io/assets/podglad.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo aplikacji Groby – miejsce spoczynku">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="Opis dla agentów LLM">
+  <link rel="icon" href="assets/icon.svg?v=16" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-180.png?v=16">
+  <meta name="theme-color" content="#fffdf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#201f1b" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="assets/style.css?v=16">
+  <script src="assets/menu.js?v=16"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Groby – miejsce spoczynku",
+    "url": "https://miejscespoczynku.github.io/",
+    "description": "Aplikacja do zapisywania lokalizacji, zdjęć i danych grobów bliskich. Bez konta i bez reklam.",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Android",
+    "inLanguage": "pl",
+    "creativeWorkStatus": "W przygotowaniu",
+    "isAccessibleForFree": true,
+    "author": { "@type": "Person", "name": "Piotr Łućko" }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#tresc">Przejdź do&nbsp;treści</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="assets/icon.svg?v=15" alt="" width="32" height="32">
-        Groby – miejsce spoczynku
+        <img src="assets/icon.svg?v=16" alt="" width="32" height="32">
+        Groby&nbsp;– miejsce spoczynku
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu">
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
@@ -39,48 +64,48 @@
     </div>
   </header>
 
-  <main>
+  <main id="tresc" tabindex="-1">
     <div class="wrap">
       <div class="hero">
-        <img class="hero-logo" src="assets/icon.svg?v=15" alt="" width="168" height="168">
+        <img class="hero-logo" src="assets/icon.svg?v=16" alt="" width="168" height="168">
         <h1>Zapisz, gdzie spoczywają Twoi bliscy</h1>
-        <p>Lokalizacja, zdjęcia i dane grobów w jednym miejscu. Trafisz tam ponownie – także po latach i na cmentarzu, którego nie znasz.</p>
-        <span class="pill">Wkrótce w Google Play</span>
-        <span class="status">Aplikacja na Androida i iOS jest w przygotowaniu.</span>
+        <p>Lokalizacja, zdjęcia i&nbsp;dane grobów w&nbsp;jednym miejscu. Trafisz tam ponownie&nbsp;– także po&nbsp;latach i&nbsp;na&nbsp;cmentarzu, którego nie&nbsp;znasz.</p>
+        <span class="pill">Wkrótce w&nbsp;Google Play</span>
+        <span class="status">Aplikacja na&nbsp;Androida i&nbsp;iOS jest w&nbsp;przygotowaniu.</span>
       </div>
 
       <section aria-labelledby="funkcje">
         <h2 id="funkcje" class="center">Co potrafi aplikacja</h2>
-        <ul class="cards">
+        <ul class="cards" role="list">
         <li class="card">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s7-6.6 7-12a7 7 0 0 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
           <h3>Lokalizacja grobu</h3>
-          <p>Zapisz dokładne miejsce na cmentarzu – z GPS i z poprawką na zdjęciu lotniczym.</p>
+          <p>Zapisz dokładne miejsce na&nbsp;cmentarzu&nbsp;– z&nbsp;GPS i&nbsp;z&nbsp;poprawką na&nbsp;zdjęciu lotniczym.</p>
         </li>
         <li class="card">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 21.2 12 12 21.2 2.8 12z"/><path d="M9 15v-2.5a1.5 1.5 0 0 1 1.5-1.5H15"/><path d="m13 8.8 2.2 2.2-2.2 2.2"/></svg>
-          <h3>Prowadź na cmentarz</h3>
-          <p>Jednym przyciskiem uruchomisz nawigację do cmentarza i do samego grobu.</p>
+          <h3>Prowadź na&nbsp;cmentarz</h3>
+          <p>Jednym przyciskiem uruchomisz nawigację do&nbsp;cmentarza i&nbsp;do&nbsp;samego grobu.</p>
         </li>
         <li class="card">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h3.5L9 5h6l1.5 2.5H20a1 1 0 0 1 1 1V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
           <h3>Zdjęcia</h3>
-          <p>Dodaj zdjęcia nagrobka. Zajmują mało miejsca i zostają w aplikacji.</p>
+          <p>Dodaj zdjęcia nagrobka. Zajmują mało miejsca i&nbsp;zostają w&nbsp;aplikacji.</p>
         </li>
         <li class="card">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M8.5 12.5h7M8.5 16.5h5"/></svg>
-          <h3>Dane i uwagi</h3>
-          <p>Kto spoczywa w grobie, daty, kwatera, rząd, numer i własne notatki.</p>
+          <h3>Dane i&nbsp;uwagi</h3>
+          <p>Kto spoczywa w&nbsp;grobie, daty, kwatera, rząd, numer i&nbsp;własne notatki.</p>
         </li>
         <li class="card">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/><path d="M12 3.5v12M7.5 11l4.5 4.5 4.5-4.5"/></svg>
           <h3>Kopia zapasowa</h3>
-          <p>Całość zapiszesz do jednego pliku i przeniesiesz na nowy telefon, także z Androida na iPhone’a.</p>
+          <p>Całość zapiszesz do&nbsp;jednego pliku i&nbsp;przeniesiesz na&nbsp;nowy telefon, także z&nbsp;Androida na&nbsp;iPhone’a.</p>
         </li>
         <li class="card">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M17.5 14.4c2.4.7 4 2.8 4 5.6"/></svg>
           <h3>Dla rodziny</h3>
-          <p>Udostępnisz bliskim informację o grobie razem z jego położeniem.</p>
+          <p>Udostępnisz bliskim informację o&nbsp;grobie razem z&nbsp;jego położeniem.</p>
         </li>
         </ul>
       </section>
@@ -89,30 +114,30 @@
         <h2 id="ekrany" class="center">Jak wygląda</h2>
         <div class="shots">
         <figure>
-          <img src="assets/ekran-lista-grobow.webp?v=15" alt="Lista grobów ze zdjęciami, cmentarzami i grupami" width="540" height="1200" loading="lazy">
+          <img src="assets/ekran-lista-grobow.webp?v=16" alt="Lista grobów ze zdjęciami, cmentarzami i grupami" width="540" height="1200" loading="lazy">
           <figcaption>Lista grobów</figcaption>
         </figure>
         <figure>
-          <img src="assets/ekran-dane-grobu.webp?v=15" alt="Dane grobu: zdjęcie, grupy, cmentarz i lokalizacja" width="540" height="1200" loading="lazy">
+          <img src="assets/ekran-dane-grobu.webp?v=16" alt="Dane grobu: zdjęcie, grupy, cmentarz i lokalizacja" width="540" height="1200" loading="lazy">
           <figcaption>Dane grobu</figcaption>
         </figure>
         <figure>
-          <img src="assets/ekran-prowadzenie.webp?v=15" alt="Prowadzenie do grobu na zdjęciu lotniczym z odległością i kierunkiem" width="540" height="1200" loading="lazy">
-          <figcaption>Mapa i nawigacja</figcaption>
+          <img src="assets/ekran-prowadzenie.webp?v=16" alt="Prowadzenie do grobu na zdjęciu lotniczym z odległością i kierunkiem" width="540" height="1200" loading="lazy">
+          <figcaption>Mapa i&nbsp;nawigacja</figcaption>
         </figure>
         </div>
-        <p class="shots-note">Osoby na zrzutach są zmyślone, a napisy na zdjęciach nagrobków zamazane. Zdjęcie lotnicze: GUGiK, geoportal.gov.pl.</p>
+        <p class="shots-note">Osoby na&nbsp;zrzutach są zmyślone, a&nbsp;napisy na&nbsp;zdjęciach nagrobków zamazane. Zdjęcie lotnicze: GUGiK, geoportal.gov.pl.</p>
       </section>
 
       <section aria-labelledby="prywatnosc">
         <div class="privacy">
           <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 4.5 5.7v5.6c0 4.7 3.1 8.4 7.5 9.9 4.4-1.5 7.5-5.2 7.5-9.9V5.7z"/><path d="m8.7 12 2.3 2.3 4.4-4.5"/></svg>
-          <h2 id="prywatnosc">Nie widzimy Twoich danych</h2>
+          <h2 id="prywatnosc">Nie&nbsp;widzimy Twoich danych</h2>
           <ul>
-            <li>Bez zakładania konta i bez logowania.</li>
-            <li>Bez reklam i bez śledzenia.</li>
-            <li>Nie mamy serwera z Twoimi danymi – nie widzimy ich i nie możemy ich nikomu przekazać.</li>
-            <li>Pełną kopię ze zdjęciami robisz sam, do pliku. Kopia Androida, jeśli ją masz włączoną, zapisuje też dane grobów (bez zdjęć) na Twoim koncie Google.</li>
+            <li>Bez zakładania konta i&nbsp;bez logowania.</li>
+            <li>Bez reklam i&nbsp;bez śledzenia.</li>
+            <li>Nie&nbsp;mamy serwera z&nbsp;Twoimi danymi&nbsp;– nie&nbsp;widzimy ich i&nbsp;nie&nbsp;możemy ich nikomu przekazać.</li>
+            <li>Pełną kopię ze&nbsp;zdjęciami robisz sam, do&nbsp;pliku. Kopia Androida, jeśli ją masz włączoną, zapisuje też dane grobów (bez zdjęć) na&nbsp;Twoim koncie Google.</li>
           </ul>
           <p>Szczegóły opisuje <a href="polityka-prywatnosci.html">polityka prywatności</a>.</p>
         </div>
@@ -128,8 +153,8 @@
         <a href="regulamin.html">Regulamin</a>
         <a href="kontakt.html">Kontakt</a>
       </nav>
-      <p>Strona nie używa plików cookie ani narzędzi śledzących.</p>
-      <p>Mapy w aplikacji: © autorzy OpenStreetMap (ODbL), OpenFreeMap, © OpenMapTiles; zdjęcia lotnicze: GUGiK. <a href="regulamin.html">Źródła danych</a></p>
+      <p>Strona nie&nbsp;używa plików cookie ani narzędzi śledzących.</p>
+      <p>Mapy w&nbsp;aplikacji: © autorzy OpenStreetMap (ODbL), OpenFreeMap, © OpenMapTiles; zdjęcia lotnicze: GUGiK. <a href="regulamin.html#zrodla">Źródła danych</a></p>
     </div>
   </footer>
 </body>

@@ -45,6 +45,20 @@ a:focus-visible, button:focus-visible {
   outline-offset: 2px;
 }
 
+/* Równe wiersze w nagłówkach, bez samotnego słowa na końcu akapitu. Spójników
+   pilnują twarde spacje w tekście. */
+h1, h2, h3, figcaption { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+/* Widoczne dopiero po wejściu klawiszem Tab */
+.skip-link {
+  position: absolute; left: 1rem; top: -6rem; z-index: 1;
+  padding: 0.7rem 1.2rem; border-radius: 0 0 0.6rem 0.6rem;
+  background: var(--brand); color: var(--on-brand); font-weight: 600;
+}
+.skip-link:focus { top: 0; }
+main:focus { outline: none; }
+
 .wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.25rem; }
 .narrow { max-width: 42rem; }
 
@@ -87,6 +101,7 @@ a:focus-visible, button:focus-visible {
   color: var(--muted); font-size: 0.9rem;
 }
 .site-footer .wrap { padding-top: 1.5rem; padding-bottom: 2rem; }
+.site-footer nav a { padding: 0.4rem 0; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-bottom: 0.75rem; }
 
 /* Strona główna */

@@ -1,0 +1,25 @@
+# Groby – miejsce spoczynku
+
+> Bezpłatna aplikacja mobilna po polsku do zapisywania, gdzie są pochowani bliscy: położenie grobu, zdjęcia, dane osób i uwagi. Bez konta, reklam i śledzenia. Wydawca: Piotr Łućko.
+
+Stan na 1 stycznia 2027 r.: aplikacja jest w przygotowaniu i nie ma jej jeszcze w Google Play ani App Store. Pierwsza będzie wersja na Androida (7.0 i nowsze), wersja na iOS jest planowana.
+
+Najważniejsze fakty:
+
+- Położenie grobu zapisuje się z GPS i można je poprawić na mapie lub zdjęciu lotniczym.
+- Do grobu prowadzi sama aplikacja (odległość i kierunek) albo zewnętrzna aplikacja map.
+- Jest wbudowana lista cmentarzy w Polsce z OpenStreetMap.
+- Wydawca nie ma serwera z danymi użytkowników i nie ma do nich dostępu.
+- Pełną kopię ze zdjęciami użytkownik zapisuje sam do pliku. Kopia zapasowa Androida, jeśli jest włączona, obejmuje dane bez zdjęć.
+- Aplikacja nie jest wyszukiwarką pochowanych: pokazuje tylko groby, które użytkownik sam wpisał albo dostał od bliskich.
+
+## Strony
+
+- [Strona główna](https://miejscespoczynku.github.io/): funkcje i zrzuty ekranu
+- [Polityka prywatności](https://miejscespoczynku.github.io/polityka-prywatnosci.html): jakie dane przetwarza aplikacja i kiedy opuszczają telefon
+- [Regulamin](https://miejscespoczynku.github.io/regulamin.html): zasady korzystania, źródła map i licencje
+- [Kontakt](https://miejscespoczynku.github.io/kontakt.html): adres miejsce.spoczynku@proton.me i zgłaszanie błędów
+
+## Opcjonalne
+
+- [Pełna treść strony w jednym pliku](https://miejscespoczynku.github.io/llms-full.txt)

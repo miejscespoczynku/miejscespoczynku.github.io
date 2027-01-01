@@ -9,13 +9,16 @@ Publiczna strona pod adresem https://miejscespoczynku.github.io – statyczne pl
 - `regulamin.html`
 - `kontakt.html` i `assets/kontakt.js` – adres e-mail z przyciskiem kopiowania (bez formularza: strona nie ma serwera)
 - `sitemap.xml`, `robots.txt` – dla wyszukiwarek; nową podstronę dopisz do mapy i daj jej `canonical`
+- `llms.txt`, `llms-full.txt` – opis i pełna treść strony dla agentów LLM; drugi plik jest generowany, pierwszy popraw ręcznie, gdy zmieni się aplikacja
+- `404.html` – strona błędu; ma adresy od `/`, bo otwiera się pod dowolną ścieżką
+- `assets/podglad.png` (obrazek przy udostępnianiu linku), `assets/icon-180.png` (ikona na ekranie iPhone’a)
 - `assets/menu.js` – menu zwijane na wąskim ekranie
 - `assets/style.css`, `assets/icon.svg`
 - `assets/ekran-*.webp` – zrzuty ekranu z emulatora: zmyślone osoby, własne zdjęcia nagrobków z zamazanymi napisami
 
-Nagłówek i stopka są powtórzone w każdym pliku – zmieniając nawigację, popraw wszystkie cztery.
+Nagłówek i stopka są powtórzone w każdym pliku – zmieniając nawigację, popraw wszystkie pięć.
 
-Pliki z `assets/` są podpinane z numerem wersji (teraz `?v=15`). Po zmianie logo, stylów lub skryptu podnieś ten numer we wszystkich czterech plikach HTML – inaczej przeglądarki przez jakiś czas pokazują starą wersję z pamięci podręcznej.
+Pliki z `assets/` są podpinane z numerem wersji (teraz `?v=16`). Po zmianie logo, stylów lub skryptu podnieś ten numer we wszystkich pięciu plikach HTML – inaczej przeglądarki przez jakiś czas pokazują starą wersję z pamięci podręcznej.
 
 ## Do uzupełnienia przed publikacją aplikacji
 
