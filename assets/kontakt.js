@@ -1,7 +1,7 @@
 // Adres, na który trafiają wiadomości z formularza. Dopóki jest pusty,
 // formularz jest wyłączony. Składany z części, żeby utrudnić zbieranie
 // adresu przez automaty: ['kontakt', 'example.pl'] daje kontakt@example.pl.
-const CONTACT = ['', ''];
+const CONTACT = ['groby.miejsca.pamieci', 'proton.me'];
 
 const form = document.getElementById('contact-form');
 const pending = document.getElementById('contact-pending');
