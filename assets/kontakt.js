@@ -1,5 +1,5 @@
 // Adres, na który trafiają wiadomości; ten sam jest wpisany w kontakt.html.
-const ADDRESS = 'groby.miejsca.pamieci@proton.me';
+const ADDRESS = 'miejsce.spoczynku@proton.me';
 
 const form = document.getElementById('contact-form');
 const copyStatus = document.getElementById('copy-status');
