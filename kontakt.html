@@ -13,15 +13,15 @@
   <meta property="og:url" content="https://miejscespoczynku.github.io/kontakt.html">
   <meta property="og:title" content="Kontakt – Groby – miejsce spoczynku">
   <meta property="og:description" content="Kontakt z wydawcą aplikacji Groby – miejsce spoczynku.">
-  <link rel="icon" href="assets/icon.svg?v=12" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=12">
-  <script src="assets/menu.js?v=12"></script>
+  <link rel="icon" href="assets/icon.svg?v=13" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=13">
+  <script src="assets/menu.js?v=13"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="assets/icon.svg?v=12" alt="" width="32" height="32">
+        <img src="assets/icon.svg?v=13" alt="" width="32" height="32">
         Groby – miejsce spoczynku
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu">
@@ -42,14 +42,17 @@
   <main class="wrap narrow doc">
     <h1>Kontakt</h1>
     <p class="meta">Pytanie, błąd albo pomysł na nową funkcję? Napisz do nas.</p>
-    <p class="address"><a href="mailto:miejsce.spoczynku@proton.me">miejsce.spoczynku<wbr>@proton.me</a></p>
-    <button id="copy-address" type="button" hidden>Kopiuj adres</button>
-    <p id="copy-status" class="copy-status" role="status"></p>
-    <p>Kliknij adres albo skopiuj go i napisz do nas ze swojej poczty.</p>
+    <p class="address">
+      <a href="mailto:miejsce.spoczynku@proton.me">miejsce.spoczynku<wbr>@proton.me</a>
+      <button id="copy-address" class="icon-button" type="button" aria-label="Kopiuj adres" title="Kopiuj adres" hidden>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h10"/></svg>
+      </button>
+      <span id="copy-status" class="copy-status" role="status"></span>
+    </p>
 
     <h2>Zgłaszasz błąd?</h2>
-    <p>Napisz, co się stało, jaki masz telefon i jaką wersję aplikacji (jest na dole ekranu „O aplikacji”).</p>
-    <p>Odpowiadamy w ciągu 14 dni.</p>
+    <p>Opisz, co się stało, i dołącz dane z telefonu. W aplikacji wejdź w „O aplikacji”, kliknij numer wersji na dole i wybierz „Kopiuj”. Potem wklej je do wiadomości.</p>
+    <p>Odpowiadamy w ciągu 7 dni.</p>
   </main>
 
   <footer class="site-footer">
@@ -64,6 +67,6 @@
       <p>Mapy w aplikacji: © autorzy OpenStreetMap (ODbL), OpenFreeMap, © OpenMapTiles; zdjęcia lotnicze: GUGiK. <a href="regulamin.html">Źródła danych</a></p>
     </div>
   </footer>
-  <script src="assets/kontakt.js?v=12"></script>
+  <script src="assets/kontakt.js?v=13"></script>
 </body>
 </html>

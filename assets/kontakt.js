@@ -1,5 +1,5 @@
-// Przycisk „Kopiuj adres”. Działa tylko z JavaScriptem, więc dopiero on go
-// pokazuje.
+// Ikona kopiowania obok adresu. Działa tylko z JavaScriptem, więc dopiero on
+// ją pokazuje.
 const ADDRESS = 'miejsce.spoczynku@proton.me';
 
 const button = document.getElementById('copy-address');
@@ -9,9 +9,8 @@ button.hidden = false;
 button.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(ADDRESS);
-    copyStatus.textContent = 'Skopiowano adres.';
+    copyStatus.textContent = 'Skopiowano';
   } catch {
-    copyStatus.textContent =
-      'Nie udało się skopiować. Zaznacz adres i skopiuj go ręcznie.';
+    copyStatus.textContent = 'Nie udało się skopiować';
   }
 });
