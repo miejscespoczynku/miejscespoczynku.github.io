@@ -116,6 +116,11 @@ h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1.25rem; }
   background: var(--surface); border: 1px solid var(--border);
   border-radius: 1rem; padding: 1.25rem;
 }
+.card-icon {
+  display: block; width: 2.75rem; height: 2.75rem; padding: 0.6rem; margin-bottom: 0.8rem;
+  background: var(--tint); border-radius: 0.8rem;
+  fill: none; stroke: var(--brand); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
 .card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
 .card p { margin: 0; color: var(--muted); }
 

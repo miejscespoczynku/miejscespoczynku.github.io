@@ -15,7 +15,7 @@ Publiczna strona pod adresem https://miejscespoczynku.github.io – statyczne pl
 
 Nagłówek i stopka są powtórzone w każdym pliku – zmieniając nawigację, popraw wszystkie cztery.
 
-Pliki z `assets/` są podpinane z numerem wersji (teraz `?v=13`). Po zmianie logo, stylów lub skryptu podnieś ten numer we wszystkich czterech plikach HTML – inaczej przeglądarki przez jakiś czas pokazują starą wersję z pamięci podręcznej.
+Pliki z `assets/` są podpinane z numerem wersji (teraz `?v=14`). Po zmianie logo, stylów lub skryptu podnieś ten numer we wszystkich czterech plikach HTML – inaczej przeglądarki przez jakiś czas pokazują starą wersję z pamięci podręcznej.
 
 ## Do uzupełnienia przed publikacją aplikacji
 
