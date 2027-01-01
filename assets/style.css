@@ -108,11 +108,12 @@ h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1.25rem; }
   justify-items: center;
 }
 .shots figure { margin: 0; text-align: center; }
-.shots svg { width: 100%; max-width: 13rem; height: auto; display: block; margin: 0 auto 0.6rem; }
+.shots img {
+  width: 100%; max-width: 15rem; height: auto; display: block; margin: 0 auto 0.6rem;
+  border: 5px solid var(--border); border-radius: 1.6rem; box-sizing: border-box;
+}
 .shots figcaption { color: var(--muted); }
-.phone-body { fill: var(--surface); stroke: var(--border); stroke-width: 3; }
-.phone-screen { fill: var(--tint); }
-.phone-text { fill: var(--muted); font: 600 11px system-ui, sans-serif; text-anchor: middle; }
+.shots-note { color: var(--muted); font-size: 0.9rem; text-align: center; margin: 1.25rem 0 0; }
 
 .privacy {
   background: var(--tint); border-radius: 1.25rem; padding: 2rem 1.5rem;
