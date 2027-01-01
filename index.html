@@ -7,17 +7,30 @@
   <meta name="referrer" content="no-referrer">
   <title>Groby – miejsce spoczynku</title>
   <meta name="description" content="Aplikacja na telefon do zapisywania lokalizacji, zdjęć i danych grobów bliskich. Dane zostają na Twoim urządzeniu.">
-  <link rel="icon" href="assets/icon.svg?v=8" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=8">
+  <link rel="canonical" href="https://miejscespoczynku.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:url" content="https://miejscespoczynku.github.io/">
+  <meta property="og:title" content="Groby – miejsce spoczynku">
+  <meta property="og:description" content="Aplikacja na telefon do zapisywania lokalizacji, zdjęć i danych grobów bliskich. Dane zostają na Twoim urządzeniu.">
+  <link rel="icon" href="assets/icon.svg?v=9" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=9">
+  <script src="assets/menu.js?v=9"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="assets/icon.svg?v=8" alt="" width="32" height="32">
+        <img src="assets/icon.svg?v=9" alt="" width="32" height="32">
         Groby – miejsce spoczynku
       </a>
-      <nav class="site-nav" aria-label="Główna nawigacja">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path class="bars" d="M4 7h16M4 12h16M4 17h16"/>
+          <path class="cross" d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Główna nawigacja">
         <a href="index.html" aria-current="page">Aplikacja</a>
         <a href="polityka-prywatnosci.html">Polityka prywatności</a>
         <a href="regulamin.html">Regulamin</a>
@@ -29,7 +42,7 @@
   <main>
     <div class="wrap">
       <div class="hero">
-        <img class="hero-logo" src="assets/icon.svg?v=8" alt="" width="168" height="168">
+        <img class="hero-logo" src="assets/icon.svg?v=9" alt="" width="168" height="168">
         <h1>Zapisz, gdzie spoczywają Twoi bliscy</h1>
         <p>Lokalizacja, zdjęcia i dane grobów w jednym miejscu. Trafisz tam ponownie – także po latach i na cmentarzu, którego nie znasz.</p>
         <span class="pill">Wkrótce w Google Play</span>
@@ -70,15 +83,15 @@
         <h2 id="ekrany" class="center">Jak wygląda</h2>
         <div class="shots">
         <figure>
-          <img src="assets/ekran-lista-grobow.webp?v=8" alt="Lista grobów ze zdjęciami, cmentarzami i grupami" width="540" height="1200" loading="lazy">
+          <img src="assets/ekran-lista-grobow.webp?v=9" alt="Lista grobów ze zdjęciami, cmentarzami i grupami" width="540" height="1200" loading="lazy">
           <figcaption>Lista grobów</figcaption>
         </figure>
         <figure>
-          <img src="assets/ekran-dane-grobu.webp?v=8" alt="Dane grobu: zdjęcie, grupy, cmentarz i lokalizacja" width="540" height="1200" loading="lazy">
+          <img src="assets/ekran-dane-grobu.webp?v=9" alt="Dane grobu: zdjęcie, grupy, cmentarz i lokalizacja" width="540" height="1200" loading="lazy">
           <figcaption>Dane grobu</figcaption>
         </figure>
         <figure>
-          <img src="assets/ekran-prowadzenie.webp?v=8" alt="Prowadzenie do grobu na zdjęciu lotniczym z odległością i kierunkiem" width="540" height="1200" loading="lazy">
+          <img src="assets/ekran-prowadzenie.webp?v=9" alt="Prowadzenie do grobu na zdjęciu lotniczym z odległością i kierunkiem" width="540" height="1200" loading="lazy">
           <figcaption>Mapa i nawigacja</figcaption>
         </figure>
         </div>

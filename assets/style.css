@@ -65,6 +65,24 @@ select:focus-visible, textarea:focus-visible {
 .site-nav a { text-decoration: none; padding: 0.4rem 0; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { text-decoration: underline; }
 
+/* Przycisk menu: tylko na wąskim ekranie i tylko z JavaScriptem */
+.menu-toggle { display: none; }
+@media (max-width: 44rem) {
+  .js .menu-toggle {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 0.6rem;
+    color: var(--text); background: transparent;
+  }
+  .menu-toggle svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .menu-toggle .cross, .menu-toggle[aria-expanded="true"] .bars { display: none; }
+  .menu-toggle[aria-expanded="true"] .cross { display: inline; }
+  .js .site-nav { display: none; }
+  .js .site-nav.open { display: flex; flex-direction: column; gap: 0; width: 100%; }
+  .js .site-nav a { padding: 0.75rem 0; border-top: 1px solid var(--border); }
+  .js .site-header .wrap { flex-wrap: wrap; column-gap: 0.5rem; }
+  .js .brand { flex: 1; min-width: 0; }
+}
+
 .site-footer {
   margin-top: 4rem; border-top: 1px solid var(--border);
   color: var(--muted); font-size: 0.9rem;
@@ -130,7 +148,6 @@ h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1.25rem; }
   background: var(--warn-bg); color: var(--warn-text);
   border-radius: 0.75rem; padding: 0.9rem 1.1rem; margin: 0 0 1.5rem;
 }
-.todo { background: var(--warn-bg); color: var(--warn-text); padding: 0 0.3rem; border-radius: 0.25rem; }
 
 form { display: grid; gap: 1.1rem; }
 label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
@@ -146,5 +163,12 @@ button {
   color: var(--on-brand); background: var(--brand);
   border: 0; border-radius: 999px; cursor: pointer;
 }
+button.secondary { color: var(--brand); background: transparent; border: 1px solid var(--brand); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.contact-address { padding: 0; }
+.contact-address h2 { margin-top: 0; }
+.address { font-size: 1.15rem; font-weight: 600; margin: 0 0 0.9rem; overflow-wrap: anywhere; }
+.contact-address .hint { margin-top: 0.9rem; }
+.copy-status { min-height: 1.6em; font-weight: 600; color: var(--brand); }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 [hidden] { display: none !important; }

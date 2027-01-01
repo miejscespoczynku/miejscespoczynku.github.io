@@ -7,17 +7,30 @@
   <meta name="referrer" content="no-referrer">
   <title>Kontakt – Groby – miejsce spoczynku</title>
   <meta name="description" content="Kontakt z wydawcą aplikacji Groby – miejsce spoczynku.">
-  <link rel="icon" href="assets/icon.svg?v=8" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=8">
+  <link rel="canonical" href="https://miejscespoczynku.github.io/kontakt.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:url" content="https://miejscespoczynku.github.io/kontakt.html">
+  <meta property="og:title" content="Kontakt – Groby – miejsce spoczynku">
+  <meta property="og:description" content="Kontakt z wydawcą aplikacji Groby – miejsce spoczynku.">
+  <link rel="icon" href="assets/icon.svg?v=9" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=9">
+  <script src="assets/menu.js?v=9"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <img src="assets/icon.svg?v=8" alt="" width="32" height="32">
+        <img src="assets/icon.svg?v=9" alt="" width="32" height="32">
         Groby – miejsce spoczynku
       </a>
-      <nav class="site-nav" aria-label="Główna nawigacja">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path class="bars" d="M4 7h16M4 12h16M4 17h16"/>
+          <path class="cross" d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Główna nawigacja">
         <a href="index.html">Aplikacja</a>
         <a href="polityka-prywatnosci.html">Polityka prywatności</a>
         <a href="regulamin.html">Regulamin</a>
@@ -29,10 +42,17 @@
   <main class="wrap narrow doc">
     <h1>Kontakt</h1>
     <p class="meta">Pytanie, błąd albo pomysł na nową funkcję? Napisz do nas.</p>
-    <p id="contact-pending" class="notice" hidden>Adres kontaktowy pojawi się tutaj przed publikacją aplikacji. Do tego czasu formularz jest wyłączony.</p>
-    <noscript><p class="notice">Formularz wymaga włączonej obsługi JavaScript.</p></noscript>
+    <section class="contact-address" aria-labelledby="adres">
+      <h2 id="adres">Napisz e-mail</h2>
+      <p class="address"><a href="mailto:groby.miejsca.pamieci@proton.me">groby.miejsca.pamieci<wbr>@proton.me</a></p>
+      <button id="copy-address" class="secondary" type="button" hidden>Kopiuj adres</button>
+      <p class="hint">Korzystasz z poczty w przeglądarce (np. Gmail, WP, Onet, Interia) albo w aplikacji w telefonie? Skopiuj adres, zacznij tam nową wiadomość i wklej go w polu „Do”.</p>
+    </section>
 
-    <form id="contact-form">
+    <h2>Albo przygotuj wiadomość tutaj</h2>
+    <noscript><p class="notice">Formularz wymaga włączonej obsługi JavaScript. Możesz napisać na adres podany wyżej.</p></noscript>
+
+    <form id="contact-form" hidden>
       <div>
         <label for="topic">Temat</label>
         <select id="topic" name="topic">
@@ -50,9 +70,13 @@
         <label for="name">Podpis (opcjonalnie)</label>
         <input id="name" name="name" type="text" autocomplete="name" maxlength="80">
       </div>
-      <button type="submit">Otwórz w programie pocztowym</button>
-      <p class="hint">Przycisk otworzy Twój program pocztowy z gotową wiadomością – wystarczy ją wysłać. Ta strona niczego nie wysyła ani nie zapisuje.</p>
+      <div class="actions">
+        <button type="submit">Otwórz w programie pocztowym</button>
+        <button id="copy-message" class="secondary" type="button">Kopiuj wiadomość</button>
+      </div>
+      <p class="hint">Nie masz programu pocztowego albo nic się nie otwiera? Skopiuj wiadomość i wyślij ją ze swojej poczty na adres podany wyżej. Ta strona niczego nie wysyła ani nie zapisuje.</p>
     </form>
+    <p id="copy-status" class="copy-status" role="status"></p>
   </main>
 
   <footer class="site-footer">
@@ -67,6 +91,6 @@
       <p>Mapy w aplikacji: © autorzy OpenStreetMap (ODbL), OpenFreeMap, © OpenMapTiles; zdjęcia lotnicze: GUGiK. <a href="regulamin.html">Źródła danych</a></p>
     </div>
   </footer>
-  <script src="assets/kontakt.js?v=8"></script>
+  <script src="assets/kontakt.js?v=9"></script>
 </body>
 </html>

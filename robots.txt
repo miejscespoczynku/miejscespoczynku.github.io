@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://miejscespoczynku.github.io/sitemap.xml
