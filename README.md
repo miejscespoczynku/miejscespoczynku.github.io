@@ -7,7 +7,7 @@ Publiczna strona pod adresem https://miejscespoczynku.github.io – statyczne pl
 - `index.html` – strona główna
 - `polityka-prywatnosci.html` – adres do podania w Google Play i App Store
 - `regulamin.html`
-- `kontakt.html` i `assets/kontakt.js` – adres z przyciskiem kopiowania i formularz, który otwiera program pocztowy odwiedzającego
+- `kontakt.html` i `assets/kontakt.js` – adres e-mail z przyciskiem kopiowania (bez formularza: strona nie ma serwera)
 - `sitemap.xml`, `robots.txt` – dla wyszukiwarek; nową podstronę dopisz do mapy i daj jej `canonical`
 - `assets/menu.js` – menu zwijane na wąskim ekranie
 - `assets/style.css`, `assets/icon.svg`
@@ -15,7 +15,7 @@ Publiczna strona pod adresem https://miejscespoczynku.github.io – statyczne pl
 
 Nagłówek i stopka są powtórzone w każdym pliku – zmieniając nawigację, popraw wszystkie cztery.
 
-Pliki z `assets/` są podpinane z numerem wersji (teraz `?v=11`). Po zmianie logo, stylów lub skryptu podnieś ten numer we wszystkich czterech plikach HTML – inaczej przeglądarki przez jakiś czas pokazują starą wersję z pamięci podręcznej.
+Pliki z `assets/` są podpinane z numerem wersji (teraz `?v=12`). Po zmianie logo, stylów lub skryptu podnieś ten numer we wszystkich czterech plikach HTML – inaczej przeglądarki przez jakiś czas pokazują starą wersję z pamięci podręcznej.
 
 ## Do uzupełnienia przed publikacją aplikacji
 
